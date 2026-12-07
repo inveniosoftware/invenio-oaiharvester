@@ -6,22 +6,6 @@
  Invenio-OAIHarvester
 ======================
 
-.. image:: https://img.shields.io/travis/inveniosoftware/invenio-oaiharvester.svg
-        :target: https://travis-ci.org/inveniosoftware/invenio-oaiharvester
-
-.. image:: https://img.shields.io/coveralls/inveniosoftware/invenio-oaiharvester.svg
-        :target: https://coveralls.io/r/inveniosoftware/invenio-oaiharvester
-
-.. image:: https://img.shields.io/github/tag/inveniosoftware/invenio-oaiharvester.svg
-        :target: https://github.com/inveniosoftware/invenio-oaiharvester/releases
-
-.. image:: https://img.shields.io/pypi/dm/invenio-oaiharvester.svg
-        :target: https://pypi.python.org/pypi/invenio-oaiharvester
-
-.. image:: https://img.shields.io/github/license/inveniosoftware/invenio-oaiharvester.svg
-        :target: https://github.com/inveniosoftware/invenio-oaiharvester/blob/master/LICENSE
-
-
 Invenio module for OAI-PMH metadata harvesting between repositories.
 
 * Free software: GPLv2 license
