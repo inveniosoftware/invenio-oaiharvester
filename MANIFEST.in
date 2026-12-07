@@ -5,7 +5,7 @@ include *.in
 include *.py
 include *.rst
 include *.txt
-include .editorconfig .dockerignore .travis.yml
+include .editorconfig .dockerignore
 include docs/requirements.txt
 include LICENSE
 include pytest.ini
